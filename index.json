@@ -1,5 +1,5 @@
 {
- "version": 449,
+ "version": 450,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1192,6 +1192,20 @@
    "tgmsg": 65,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANBaws5NdzsSwemI9bkwFHQ0XyKzKUAAl4jAAJWo1hQnjXs-_mF1CM9BA",
    "added": "2026-11-28T20:27:30.332Z"
+  },
+  {
+   "id": "fmx0v6azqcz4",
+   "subject": "anatomy",
+   "lesson": "",
+   "kind": "summary",
+   "title": "ترجمة Histology كامل",
+   "name": "anatomy_gen_summary_mx0v6azqcz4.pdf",
+   "ext": "pdf",
+   "size": 7739715,
+   "tg": "BQACAgQAAyEGAATpAgXVAANCaws5xpCv3u5gacVzYCcYf0XFrNQAAl8jAAJWo1hQuxqnTOpW1qk9BA",
+   "tgmsg": 66,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANCaws5xpCv3u5gacVzYCcYf0XFrNQAAl8jAAJWo1hQuxqnTOpW1qk9BA",
+   "added": "2026-11-28T20:29:49.478Z"
   }
  ],
  "lessons": {
