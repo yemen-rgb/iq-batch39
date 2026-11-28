@@ -1,5 +1,5 @@
 {
- "version": 448,
+ "version": 449,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1178,6 +1178,20 @@
    "size": 0,
    "url": "https://t.me/ph39r/456",
    "added": "2026-11-27T14:50:27.004Z"
+  },
+  {
+   "id": "fmx0v3bmkf75",
+   "subject": "anatomy",
+   "lesson": "",
+   "kind": "summary",
+   "title": "Histology",
+   "name": "anatomy_gen_summary_mx0v3bmkf75.pdf",
+   "ext": "pdf",
+   "size": 3411778,
+   "tg": "BQACAgQAAyEGAATpAgXVAANBaws5NdzsSwemI9bkwFHQ0XyKzKUAAl4jAAJWo1hQnjXs-_mF1CM9BA",
+   "tgmsg": 65,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANBaws5NdzsSwemI9bkwFHQ0XyKzKUAAl4jAAJWo1hQnjXs-_mF1CM9BA",
+   "added": "2026-11-28T20:27:30.332Z"
   }
  ],
  "lessons": {
