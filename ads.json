@@ -1,16 +1,6 @@
 {
- "version": 42,
+ "version": 43,
  "items": [
-  {
-   "id": "amx0wkqqbibp",
-   "img": "ads/ad_amx0wkqqbibp.jpg",
-   "title": "",
-   "text": "",
-   "link": "",
-   "popup": true,
-   "at": "2026-11-28T21:09:02.675Z",
-   "exp": "2026-12-01T21:09:02.675Z"
-  },
   {
    "id": "amx0srx7r2om",
    "img": "ads/ad_amx0srx7r2om.jpg",
