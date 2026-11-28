@@ -1,5 +1,5 @@
 {
- "version": 55,
+ "version": 56,
  "days": {
   "2026-11-13": {
    "lectures": [],
@@ -451,7 +451,7 @@
      "room": "معمل الصيدلانيات",
      "doctor": "ص/ إبراهيم قاسم",
      "status": "cancelled",
-     "note": "اعتذر الدكتور عن المحاضرة"
+     "note": "اعتذر الدكتور عن المحاضرة."
     },
     {
      "subject": "computer_practical",
@@ -467,5 +467,5 @@
    "holiday": null
   }
  },
- "updated": "2026-11-28T18:14:12.599Z"
+ "updated": "2026-11-28T18:15:20.097Z"
 }
