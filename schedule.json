@@ -1,5 +1,5 @@
 {
- "version": 53,
+ "version": 54,
  "days": {
   "2026-11-13": {
    "lectures": [],
@@ -390,8 +390,8 @@
      "end": "09:30",
      "room": "معمل الصيدلانيات",
      "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
+     "status": "cancelled",
+     "note": "اعتذر الدكتور عن المحاضرة"
     },
     {
      "subject": "computer_practical",
@@ -420,8 +420,8 @@
      "end": "11:00",
      "room": "معمل الصيدلانيات",
      "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
+     "status": "cancelled",
+     "note": "اعتذر الدكتور عن المحاضرة"
     },
     {
      "subject": "physical_pharmacy_practical",
@@ -430,8 +430,8 @@
      "end": "12:30",
      "room": "معمل الصيدلانيات",
      "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
+     "status": "cancelled",
+     "note": "اعتذر الدكتور عن المحاضرة"
     },
     {
      "subject": "computer_practical",
@@ -460,12 +460,12 @@
      "end": "14:00",
      "room": "معمل الصيدلانيات",
      "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
+     "status": "cancelled",
+     "note": "اعتذر الدكتور عن المحاضرة"
     }
    ],
    "holiday": null
   }
  },
- "updated": "2026-11-28T12:57:01.216Z"
+ "updated": "2026-11-28T17:53:03.447Z"
 }
