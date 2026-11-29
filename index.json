@@ -1,5 +1,5 @@
 {
- "version": 450,
+ "version": 451,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1206,6 +1206,20 @@
    "tgmsg": 66,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANCaws5xpCv3u5gacVzYCcYf0XFrNQAAl8jAAJWo1hQuxqnTOpW1qk9BA",
    "added": "2026-11-28T20:29:49.478Z"
+  },
+  {
+   "id": "fmx25noyrthw",
+   "subject": "anatomy",
+   "lesson": "l4",
+   "kind": "summary",
+   "title": "ملخص شامل لمحاضرة علم التشريح والأنسجة Anatomy & Histology",
+   "name": "anatomy_l4_summary_mx25noyrthw.pdf",
+   "ext": "pdf",
+   "size": 231634,
+   "tg": "BQACAgQAAyEGAATpAgXVAANDawxquq7F1O4Y5AcStMMG7nSBtPQAAqsfAAJWo2BQlIyDD6duFQE9BA",
+   "tgmsg": 67,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANDawxquq7F1O4Y5AcStMMG7nSBtPQAAqsfAAJWo2BQlIyDD6duFQE9BA",
+   "added": "2026-11-29T18:11:03.075Z"
   }
  ],
  "lessons": {
