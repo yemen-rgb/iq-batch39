@@ -1,5 +1,5 @@
 {
- "version": 177,
+ "version": 178,
  "notices": [
   {
    "id": "nmw74veaknfwl",
@@ -76,6 +76,17 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-11-29T13:20:13.123Z",
+   "expires_at": null
+  },
+  {
+   "id": "nmx1xl78j91hf",
+   "title": ".",
+   "body": ".",
+   "kind": "notice",
+   "from": "admin",
+   "audience": "all",
+   "urgent": false,
+   "created_at": "2026-11-29T14:25:09.859Z",
    "expires_at": null
   }
  ],
