@@ -1,5 +1,5 @@
 {
- "version": 175,
+ "version": 176,
  "notices": [
   {
    "id": "nmw74veaknfwl",
@@ -76,6 +76,17 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-11-29T13:19:25.063Z",
+   "expires_at": null
+  },
+  {
+   "id": "nmx1v9ohvrh9g",
+   "title": "تغيير في جدول الاثنين، 30 نوفمبر",
+   "body": "🏖 إجازة🎉🎉 — أعلن لكم أن غداً الاثنين الموافق 30 نوفمبر إجازة رسمية بمناسبة عيد الجلاء.",
+   "kind": "notice",
+   "from": "rep",
+   "audience": "all",
+   "urgent": true,
+   "created_at": "2026-11-29T13:20:13.123Z",
    "expires_at": null
   }
  ],
