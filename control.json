@@ -1,5 +1,5 @@
 {
- "version": 174,
+ "version": 175,
  "notices": [
   {
    "id": "nmw74veaknfwl",
@@ -65,6 +65,17 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-11-28T18:15:25.056Z",
+   "expires_at": null
+  },
+  {
+   "id": "nmx1v8nevsbiy",
+   "title": "تغيير في جدول الاثنين، 30 نوفمبر",
+   "body": "🏖 إجازة🎉🎉 — أعلن لكم أن غداً الاثنين الموافق 30 نوفمبر إجازة رسمية بمناسبة عيد الجلاء؛ الذكرى لجلاء آخر جندي بريطاني.",
+   "kind": "notice",
+   "from": "rep",
+   "audience": "all",
+   "urgent": true,
+   "created_at": "2026-11-29T13:19:25.063Z",
    "expires_at": null
   }
  ],
