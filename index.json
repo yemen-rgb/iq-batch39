@@ -1,5 +1,5 @@
 {
- "version": 453,
+ "version": 454,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1220,6 +1220,18 @@
    "size": 0,
    "url": "https://t.me/ph39r/455",
    "added": "2026-11-27T14:49:02.638Z"
+  },
+  {
+   "id": "fmx25qw74elw",
+   "subject": "computer_practical",
+   "lesson": "l3",
+   "kind": "audio",
+   "title": "تسجيل المحاضرة",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://t.me/ph39rr/128",
+   "added": "2026-11-29T18:13:32.416Z"
   }
  ],
  "lessons": {
