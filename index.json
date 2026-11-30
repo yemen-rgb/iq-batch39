@@ -1,5 +1,5 @@
 {
- "version": 467,
+ "version": 468,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1272,6 +1272,20 @@
    "tgmsg": 70,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANGaw2XT3jsDZYRxGxld5a-QZ0jWQIAAr0hAAJfyHBQ5rlEFlAmo009BA",
    "added": "2026-11-30T15:33:31.334Z"
+  },
+  {
+   "id": "fmx3fsqhvxzn",
+   "subject": "calculations",
+   "lesson": "l4",
+   "kind": "other",
+   "title": "صور المحاضرة",
+   "name": "calculations_l4_other_mx3fsqhvxzn.pdf",
+   "ext": "pdf",
+   "size": 1385098,
+   "tg": "BQACAgQAAyEGAATpAgXVAANHaw2Zcx6LfkYf4ywMrCNgNUB0MAcAAsYhAAJfyHBQIsAK6PztU1Q9BA",
+   "tgmsg": 71,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANHaw2Zcx6LfkYf4ywMrCNgNUB0MAcAAsYhAAJfyHBQIsAK6PztU1Q9BA",
+   "added": "2026-11-30T15:42:40.675Z"
   }
  ],
  "lessons": {
