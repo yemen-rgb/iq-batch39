@@ -1,5 +1,5 @@
 {
- "version": 472,
+ "version": 473,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -520,18 +520,16 @@
    "added": "2026-11-14T14:18:25.912Z"
   },
   {
-   "id": "fmwgism4ozuq",
+   "id": "fmwgid027wxz",
    "subject": "calculations",
    "lesson": "l2",
-   "kind": "summary",
-   "title": "ملخص المحاضرة (١)",
-   "name": "calculations_l2_summary_mwgism4ozuq.pdf",
-   "ext": "pdf",
-   "size": 1020293,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
-   "added": "2026-11-14T14:47:51.816Z",
-   "tg": "BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
-   "tgmsg": 24
+   "kind": "audio",
+   "title": "تسجيل المحاضرة",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://t.me/ph39r/374",
+   "added": "2026-11-14T14:35:43.375Z"
   },
   {
    "id": "fmwqkvp63m79",
@@ -572,16 +570,18 @@
    "added": "2026-11-14T13:48:54.949Z"
   },
   {
-   "id": "fmwgid027wxz",
+   "id": "fmwgism4ozuq",
    "subject": "calculations",
    "lesson": "l2",
-   "kind": "audio",
-   "title": "تسجيل المحاضرة",
-   "link": true,
-   "ext": "",
-   "size": 0,
-   "url": "https://t.me/ph39r/374",
-   "added": "2026-11-14T14:35:43.375Z"
+   "kind": "summary",
+   "title": "ملخص المحاضرة (١)",
+   "name": "calculations_l2_summary_mwgism4ozuq.pdf",
+   "ext": "pdf",
+   "size": 1020293,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
+   "added": "2026-11-14T14:47:51.816Z",
+   "tg": "BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
+   "tgmsg": 24
   },
   {
    "id": "fmwi1ehg1rq1",
