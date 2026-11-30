@@ -1,5 +1,5 @@
 {
- "version": 455,
+ "version": 456,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1232,6 +1232,20 @@
    "size": 0,
    "url": "https://t.me/ph39rr/128",
    "added": "2026-11-29T18:13:32.416Z"
+  },
+  {
+   "id": "fmx3egbvxfl9",
+   "subject": "english2",
+   "lesson": "l5",
+   "kind": "summary",
+   "title": "ترجمة وحل تمارين",
+   "name": "english2_l5_summary_mx3egbvxfl9.pdf",
+   "ext": "pdf",
+   "size": 1603493,
+   "tg": "BQACAgQAAyEGAATpAgXVAANEaw2Qoo0YIoSyJqpGimI-kCT-sWQAAqUhAAJfyHBQTnD9GgjTV989BA",
+   "tgmsg": 68,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANEaw2Qoo0YIoSyJqpGimI-kCT-sWQAAqUhAAJfyHBQTnD9GgjTV989BA",
+   "added": "2026-11-30T15:05:02.253Z"
   }
  ],
  "lessons": {
