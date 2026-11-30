@@ -1,5 +1,5 @@
 {
- "version": 457,
+ "version": 458,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1258,6 +1258,20 @@
    "size": 0,
    "url": "https://youtu.be/itBnOcedQ2c",
    "added": "2026-11-30T15:06:27.463Z"
+  },
+  {
+   "id": "fmx3f13utz78",
+   "subject": "calculations",
+   "lesson": "l3",
+   "kind": "other",
+   "title": "صور المحاضرة الاولى حسابات_compress",
+   "name": "calculations_l3_other_mx3f13utz78.pdf",
+   "ext": "pdf",
+   "size": 1053727,
+   "tg": "BQACAgQAAyEGAATpAgXVAANFaw2UahktfHtAVfhVWzNkpscB1BgAAqwhAAJfyHBQEb4wjJMdB0o9BA",
+   "tgmsg": 69,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANFaw2UahktfHtAVfhVWzNkpscB1BgAAqwhAAJfyHBQEb4wjJMdB0o9BA",
+   "added": "2026-11-30T15:21:11.621Z"
   }
  ],
  "lessons": {
