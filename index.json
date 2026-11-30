@@ -1,5 +1,5 @@
 {
- "version": 474,
+ "version": 475,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -570,18 +570,18 @@
    "added": "2026-11-14T13:48:54.949Z"
   },
   {
-   "id": "fmwgism4ozuq",
+   "id": "fmx3fgymerr4",
    "subject": "calculations",
    "lesson": "l2",
-   "kind": "summary",
-   "title": "ملخص المحاضرة (١)",
-   "name": "calculations_l2_summary_mwgism4ozuq.pdf",
+   "kind": "other",
+   "title": "صور",
+   "name": "calculations_l2_other_mx3fgymerr4.pdf",
    "ext": "pdf",
-   "size": 1020293,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
-   "added": "2026-11-14T14:47:51.816Z",
-   "tg": "BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
-   "tgmsg": 24
+   "size": 1732789,
+   "tg": "BQACAgQAAyEGAATpAgXVAANGaw2XT3jsDZYRxGxld5a-QZ0jWQIAAr0hAAJfyHBQ5rlEFlAmo009BA",
+   "tgmsg": 70,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANGaw2XT3jsDZYRxGxld5a-QZ0jWQIAAr0hAAJfyHBQ5rlEFlAmo009BA",
+   "added": "2026-11-30T15:33:31.334Z"
   },
   {
    "id": "fmwi1ehg1rq1",
@@ -1080,18 +1080,18 @@
    "added": "2026-11-22T13:39:40.024Z"
   },
   {
-   "id": "fmx3fgymerr4",
+   "id": "fmwgism4ozuq",
    "subject": "calculations",
    "lesson": "l2",
-   "kind": "other",
-   "title": "صور",
-   "name": "calculations_l2_other_mx3fgymerr4.pdf",
+   "kind": "summary",
+   "title": "ملخص المحاضرة (١)",
+   "name": "calculations_l2_summary_mwgism4ozuq.pdf",
    "ext": "pdf",
-   "size": 1732789,
-   "tg": "BQACAgQAAyEGAATpAgXVAANGaw2XT3jsDZYRxGxld5a-QZ0jWQIAAr0hAAJfyHBQ5rlEFlAmo009BA",
-   "tgmsg": 70,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANGaw2XT3jsDZYRxGxld5a-QZ0jWQIAAr0hAAJfyHBQ5rlEFlAmo009BA",
-   "added": "2026-11-30T15:33:31.334Z"
+   "size": 1020293,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
+   "added": "2026-11-14T14:47:51.816Z",
+   "tg": "BQACAgQAAyEGAATpAgXVAAMYavoHQTqLDwhjNBxsUnO83KVPadwAAhgkAAKOtNFTIXueEvCqBoM9BA",
+   "tgmsg": 24
   },
   {
    "id": "fmwm360em0n7",
