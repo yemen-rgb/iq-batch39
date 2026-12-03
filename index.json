@@ -1,5 +1,5 @@
 {
- "version": 486,
+ "version": 487,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1322,6 +1322,18 @@
    "size": 0,
    "url": "https://t.me/ph39r/468",
    "added": "2026-12-03T16:57:58.654Z"
+  },
+  {
+   "id": "fmx7sulzmjut",
+   "subject": "arabic2",
+   "lesson": "l1",
+   "kind": "audio",
+   "title": "تسجيل المحاضرة الرابعة",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://t.me/ph39r/469",
+   "added": "2026-12-03T16:59:07.858Z"
   }
  ],
  "lessons": {
