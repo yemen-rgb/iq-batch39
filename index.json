@@ -1,5 +1,5 @@
 {
- "version": 488,
+ "version": 489,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1322,6 +1322,18 @@
    "size": 0,
    "url": "https://t.me/ph39r/469",
    "added": "2026-12-03T16:59:07.858Z"
+  },
+  {
+   "id": "fmx7v5gtzjzl",
+   "subject": "anatomy",
+   "lesson": "l1",
+   "kind": "video",
+   "title": "فيديو توضيحي",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://youtu.be/sPXqeRS0oSg",
+   "added": "2026-12-03T18:03:33.623Z"
   }
  ],
  "lessons": {
