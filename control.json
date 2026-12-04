@@ -1,5 +1,5 @@
 {
- "version": 194,
+ "version": 195,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -86,11 +86,8 @@
   "at": "2026-11-25T19:30:41.871Z"
  },
  "force": {
-  "on": true,
-  "min": 10,
-  "link": "https://github.com/yemen-rgb/iq-apk/releases/download/students-v1.0.59-47/IQ-students-1.0.59.apk",
-  "msg": "",
-  "at": "2026-12-04T16:26:02.924Z"
+  "on": false,
+  "at": "2026-12-04T16:37:09.677Z"
  },
  "chat": {
   "on": true,
