@@ -1,5 +1,5 @@
 {
- "version": 192,
+ "version": 193,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -86,11 +86,8 @@
   "at": "2026-11-25T19:30:41.871Z"
  },
  "force": {
-  "on": true,
-  "min": 10,
-  "link": "https://t.me/iq39_updates/30",
-  "msg": "",
-  "at": "2026-12-04T14:20:12.150Z"
+  "on": false,
+  "at": "2026-12-04T16:25:48.177Z"
  },
  "chat": {
   "on": true,
