@@ -1,6 +1,6 @@
 {
- "version": 1,
- "current": 11,
+ "version": 2,
+ "current": 12,
  "versions": [
   {
    "v": 11,
@@ -8,6 +8,14 @@
    "size": 2878854,
    "sha256": "bd185cb1c91023fc8eb5a13172feb2c8a960c412fc0f97571344e5825461949f",
    "at": "2026-12-04T23:58:50.476Z",
+   "note": ""
+  },
+  {
+   "v": 12,
+   "file": "app/app_v12.html",
+   "size": 2880310,
+   "sha256": "6a77afa0ae97736b83b83addb80ccdea7db08595edb1eb28dd72ea9ce35f0200",
+   "at": "2026-12-05T15:01:27.989Z",
    "note": ""
   }
  ]
