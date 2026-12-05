@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "current": 11,
+ "versions": [
+  {
+   "v": 11,
+   "tg": "BQACAgQAAyEGAATpAgXVAANIaxQpI5WWWdNd7UojfG0detsxZgQAAn8gAALEmKhQpescale7sbo9BA",
+   "tgmsg": 72,
+   "gz": true,
+   "size": 2880310,
+   "zsize": 940346,
+   "sha256": "43011fab0a23d5f599374833fad1f37108bccb54762d4f4ecffe1002f9753e40",
+   "at": "2026-12-05T15:09:18.900Z",
+   "note": ""
+  }
+ ]
+}
