@@ -1,5 +1,5 @@
 {
- "version": 64,
+ "version": 65,
  "days": {
   "2026-11-14": {
    "lectures": [],
@@ -587,8 +587,8 @@
     {
      "subject": "computer_practical",
      "title": "المجموعة B",
-     "time": "12:30",
-     "end": "14:00",
+     "time": "11:00",
+     "end": "12:30",
      "room": "معمل الحاسوب",
      "doctor": "م/ أكرم عبد الله",
      "status": "normal",
@@ -618,5 +618,5 @@
    "holiday": null
   }
  },
- "updated": "2026-12-05T14:44:28.591Z"
+ "updated": "2026-12-05T14:48:33.848Z"
 }
