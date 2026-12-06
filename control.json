@@ -1,5 +1,5 @@
 {
- "version": 230,
+ "version": 231,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -113,5 +113,13 @@
    ]
   },
   "at": "2026-12-06T16:14:18.250Z"
+ },
+ "apk": {
+  "code": 29942942,
+  "name": "IQ-students-1.0.10.apk",
+  "tg": "BQACAgQAAyEGAAMBApd8PAADMGsVleObXCI60rVeqip8HuOrbgjOAAK0KgAC72mwUPlt4ArU-BSEPQQ",
+  "size": 4936552,
+  "note": "حدث يا منعاه",
+  "at": "2026-12-06T17:08:29.338Z"
  }
 }
