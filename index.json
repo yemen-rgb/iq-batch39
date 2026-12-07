@@ -1,5 +1,5 @@
 {
- "version": 542,
+ "version": 543,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1360,18 +1360,18 @@
    "added": "2026-12-03T18:03:33.623Z"
   },
   {
-   "id": "fmxdosma9tr8",
+   "id": "fmxdpncs5rcf",
    "subject": "anatomy",
    "lesson": "l5",
    "kind": "summary",
-   "title": "مصطلحات مهمة",
-   "name": "anatomy_l5_summary_mxdosma9tr8.pdf",
+   "title": "ترجمه",
+   "name": "anatomy_l5_summary_mxdpncs5rcf.pdf",
    "ext": "pdf",
-   "size": 864045,
-   "tg": "BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
-   "tgmsg": 74,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
-   "added": "2026-12-07T19:52:13.521Z"
+   "size": 12167889,
+   "tg": "BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "tgmsg": 83,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "added": "2026-12-07T20:16:07.541Z"
   },
   {
    "id": "fmwz3k7fydqf",
@@ -1410,18 +1410,18 @@
    "added": "2026-11-19T13:31:37.478Z"
   },
   {
-   "id": "fmxdpncs5rcf",
+   "id": "fmxdosma9tr8",
    "subject": "anatomy",
    "lesson": "l5",
    "kind": "summary",
-   "title": "ترجمه",
-   "name": "anatomy_l5_summary_mxdpncs5rcf.pdf",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l5_summary_mxdosma9tr8.pdf",
    "ext": "pdf",
-   "size": 12167889,
-   "tg": "BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
-   "tgmsg": 83,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
-   "added": "2026-12-07T20:16:07.541Z"
+   "size": 864045,
+   "tg": "BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
+   "tgmsg": 74,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
+   "added": "2026-12-07T19:52:13.521Z"
   },
   {
    "id": "fmxdp336y3d0",
