@@ -1,5 +1,5 @@
 {
- "version": 535,
+ "version": 536,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1131,7 +1131,7 @@
    "id": "fmx3fsqhvxzn",
    "subject": "calculations",
    "lesson": "l4",
-   "kind": "other",
+   "kind": "lecture",
    "title": "صور المحاضرة",
    "name": "calculations_l4_other_mx3fsqhvxzn.pdf",
    "ext": "pdf",
