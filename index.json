@@ -1,5 +1,5 @@
 {
- "version": 499,
+ "version": 500,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1376,6 +1376,20 @@
    "tgmsg": 75,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANLaxcOmjRSo3LePkHJIMiTeiBVah8AAjghAAI487lQwjTb2RdqFWo9BA",
    "added": "2026-12-07T19:52:55.612Z"
+  },
+  {
+   "id": "fmxdoub8nr38",
+   "subject": "anatomy",
+   "lesson": "l2",
+   "kind": "summary",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l2_summary_mxdoub8nr38.pdf",
+   "ext": "pdf",
+   "size": 873943,
+   "tg": "BQACAgQAAyEGAATpAgXVAANMaxcOwR5ZpXYzyJ96omP_ukliacIAAjkhAAI487lQgs14inupQLc9BA",
+   "tgmsg": 76,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANMaxcOwR5ZpXYzyJ96omP_ukliacIAAjkhAAI487lQgs14inupQLc9BA",
+   "added": "2026-12-07T19:53:32.519Z"
   }
  ],
  "lessons": {
