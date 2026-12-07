@@ -1,5 +1,5 @@
 {
- "version": 497,
+ "version": 498,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1362,6 +1362,20 @@
    "tgmsg": 74,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
    "added": "2026-12-07T19:52:13.521Z"
+  },
+  {
+   "id": "fmxdotirg0hs",
+   "subject": "anatomy",
+   "lesson": "l4",
+   "kind": "summary",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l4_summary_mxdotirg0hs.pdf",
+   "ext": "pdf",
+   "size": 869091,
+   "tg": "BQACAgQAAyEGAATpAgXVAANLaxcOmjRSo3LePkHJIMiTeiBVah8AAjghAAI487lQwjTb2RdqFWo9BA",
+   "tgmsg": 75,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANLaxcOmjRSo3LePkHJIMiTeiBVah8AAjghAAI487lQwjTb2RdqFWo9BA",
+   "added": "2026-12-07T19:52:55.612Z"
   }
  ],
  "lessons": {
