@@ -1,5 +1,5 @@
 {
- "version": 525,
+ "version": 526,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -513,7 +513,7 @@
    "id": "fmx3fgymerr4",
    "subject": "calculations",
    "lesson": "l2",
-   "kind": "other",
+   "kind": "summary",
    "title": "صور المحاضرة",
    "name": "calculations_l2_other_mx3fgymerr4.pdf",
    "ext": "pdf",
