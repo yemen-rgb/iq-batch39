@@ -1,5 +1,5 @@
 {
- "version": 500,
+ "version": 501,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1390,6 +1390,20 @@
    "tgmsg": 76,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANMaxcOwR5ZpXYzyJ96omP_ukliacIAAjkhAAI487lQgs14inupQLc9BA",
    "added": "2026-12-07T19:53:32.519Z"
+  },
+  {
+   "id": "fmxdov1q6np3",
+   "subject": "anatomy",
+   "lesson": "l3",
+   "kind": "summary",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l3_summary_mxdov1q6np3.pdf",
+   "ext": "pdf",
+   "size": 859325,
+   "tg": "BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
+   "tgmsg": 77,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
+   "added": "2026-12-07T19:54:06.846Z"
   }
  ],
  "lessons": {
