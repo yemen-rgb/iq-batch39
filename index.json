@@ -1,5 +1,5 @@
 {
- "version": 496,
+ "version": 497,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1348,6 +1348,20 @@
    "tgmsg": 73,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANJaxcOIZl-5nSeYsoZTKz3jSjwT74AAjQhAAI487lQ4Q30JK24hsg9BA",
    "added": "2026-12-07T19:50:52.779Z"
+  },
+  {
+   "id": "fmxdosma9tr8",
+   "subject": "anatomy",
+   "lesson": "l5",
+   "kind": "summary",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l5_summary_mxdosma9tr8.pdf",
+   "ext": "pdf",
+   "size": 864045,
+   "tg": "BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
+   "tgmsg": 74,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANKaxcOclYlq58yqcuo0AKeXWmtIkAAAjYhAAI487lQ1cuYeKwHtiw9BA",
+   "added": "2026-12-07T19:52:13.521Z"
   }
  ],
  "lessons": {
