@@ -1,5 +1,5 @@
 {
- "version": 512,
+ "version": 513,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1418,6 +1418,20 @@
    "tgmsg": 78,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
    "added": "2026-12-07T19:57:01.204Z"
+  },
+  {
+   "id": "fmxdp336y3d0",
+   "subject": "physical_pharmacy_practical",
+   "lesson": "l6",
+   "kind": "summary",
+   "title": "ملخص المحاضرة",
+   "name": "physical_pharmacy_practical_l6_summary_mxdp336y3d0.pdf",
+   "ext": "pdf",
+   "size": 3816378,
+   "tg": "BQACAgQAAyEGAATpAgXVAANPaxcQWawOHCuw-QAB8hMBr8tpWF33AAI-IQACOPO5UDaX1MT61E7HPQQ",
+   "tgmsg": 79,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANPaxcQWawOHCuw-QAB8hMBr8tpWF33AAI-IQACOPO5UDaX1MT61E7HPQQ",
+   "added": "2026-12-07T20:00:21.994Z"
   }
  ],
  "lessons": {
