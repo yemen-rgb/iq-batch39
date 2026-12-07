@@ -1,5 +1,5 @@
 {
- "version": 508,
+ "version": 509,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -952,18 +952,18 @@
    "added": "2026-11-24T17:35:18.282Z"
   },
   {
-   "id": "fmwuzgnabag1",
+   "id": "fmxdov1q6np3",
    "subject": "anatomy",
    "lesson": "l3",
    "kind": "summary",
-   "title": "ترجمة",
-   "name": "anatomy_l3_summary_mwuzgnabag1.pdf",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l3_summary_mxdov1q6np3.pdf",
    "ext": "pdf",
-   "size": 6634570,
-   "tg": "BQACAgQAAyEGAATpAgXVAAM3awXMtI31r8EusJzn-4B6SdaaEkQAAnohAAJrhilQnDYvQAtQRnA9BA",
-   "tgmsg": 55,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAAM3awXMtI31r8EusJzn-4B6SdaaEkQAAnohAAJrhilQnDYvQAtQRnA9BA",
-   "added": "2026-11-24T17:43:13.379Z"
+   "size": 859325,
+   "tg": "BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
+   "tgmsg": 77,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
+   "added": "2026-12-07T19:54:06.846Z"
   },
   {
    "id": "fmwz3dz0mebp",
@@ -994,18 +994,18 @@
    "added": "2026-11-24T17:38:01.283Z"
   },
   {
-   "id": "fmxdov1q6np3",
+   "id": "fmwuzgnabag1",
    "subject": "anatomy",
    "lesson": "l3",
    "kind": "summary",
-   "title": "مصطلحات مهمة",
-   "name": "anatomy_l3_summary_mxdov1q6np3.pdf",
+   "title": "ترجمة",
+   "name": "anatomy_l3_summary_mwuzgnabag1.pdf",
    "ext": "pdf",
-   "size": 859325,
-   "tg": "BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
-   "tgmsg": 77,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANNaxcO4XT6WvoEfxLxXM3Vd0sgt-EAAjshAAI487lQJbcea-w6r549BA",
-   "added": "2026-12-07T19:54:06.846Z"
+   "size": 6634570,
+   "tg": "BQACAgQAAyEGAATpAgXVAAM3awXMtI31r8EusJzn-4B6SdaaEkQAAnohAAJrhilQnDYvQAtQRnA9BA",
+   "tgmsg": 55,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAAM3awXMtI31r8EusJzn-4B6SdaaEkQAAnohAAJrhilQnDYvQAtQRnA9BA",
+   "added": "2026-11-24T17:43:13.379Z"
   },
   {
    "id": "fmww7e7v196p",
