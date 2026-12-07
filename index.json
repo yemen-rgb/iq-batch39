@@ -1,5 +1,5 @@
 {
- "version": 536,
+ "version": 537,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1284,16 +1284,18 @@
    "added": "2026-11-27T14:46:27.758Z"
   },
   {
-   "id": "fmx7slnv0mg6",
+   "id": "fmxdpb9c46uw",
    "subject": "calculations",
    "lesson": "l5",
-   "kind": "audio",
-   "title": "تسجيل المحاضرة",
-   "link": true,
-   "ext": "",
-   "size": 0,
-   "url": "https://t.me/ph39r/466",
-   "added": "2026-12-03T16:52:10.380Z"
+   "kind": "summary",
+   "title": "صور المحاضرة",
+   "name": "calculations_l5_summary_mxdpb9c46uw.pdf",
+   "ext": "pdf",
+   "size": 1993279,
+   "tg": "BQACAgQAAyEGAATpAgXVAANRaxcR7DlHLcfFdN_ShAh-S_F0CvYAAkAhAAI487lQc76Lhtv_QZA9BA",
+   "tgmsg": 81,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANRaxcR7DlHLcfFdN_ShAh-S_F0CvYAAkAhAAI487lQc76Lhtv_QZA9BA",
+   "added": "2026-12-07T20:06:43.204Z"
   },
   {
    "id": "fmx7srmxhnrz",
@@ -1460,18 +1462,16 @@
    "added": "2026-12-03T16:57:58.654Z"
   },
   {
-   "id": "fmxdpb9c46uw",
+   "id": "fmx7slnv0mg6",
    "subject": "calculations",
    "lesson": "l5",
-   "kind": "summary",
-   "title": "صور المحاضرة",
-   "name": "calculations_l5_summary_mxdpb9c46uw.pdf",
-   "ext": "pdf",
-   "size": 1993279,
-   "tg": "BQACAgQAAyEGAATpAgXVAANRaxcR7DlHLcfFdN_ShAh-S_F0CvYAAkAhAAI487lQc76Lhtv_QZA9BA",
-   "tgmsg": 81,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANRaxcR7DlHLcfFdN_ShAh-S_F0CvYAAkAhAAI487lQc76Lhtv_QZA9BA",
-   "added": "2026-12-07T20:06:43.204Z"
+   "kind": "audio",
+   "title": "تسجيل المحاضرة",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://t.me/ph39r/466",
+   "added": "2026-12-03T16:52:10.380Z"
   }
  ],
  "lessons": {
