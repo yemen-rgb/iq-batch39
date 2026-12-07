@@ -1,5 +1,5 @@
 {
- "version": 521,
+ "version": 522,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1408,16 +1408,18 @@
    "added": "2026-11-19T13:31:37.478Z"
   },
   {
-   "id": "fmx7st4lav8d",
+   "id": "fmxdoys9gve9",
    "subject": "anatomy",
    "lesson": "l5",
-   "kind": "audio",
-   "title": "تسجيل المحاضرة",
-   "link": true,
-   "ext": "",
-   "size": 0,
-   "url": "https://t.me/ph39r/468",
-   "added": "2026-12-03T16:57:58.654Z"
+   "kind": "summary",
+   "title": "ملخص المحاضرة",
+   "name": "anatomy_l5_summary_mxdoys9gve9.pdf",
+   "ext": "pdf",
+   "size": 758021,
+   "tg": "BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
+   "tgmsg": 78,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
+   "added": "2026-12-07T19:57:01.204Z"
   },
   {
    "id": "fmxdp336y3d0",
@@ -1446,18 +1448,16 @@
    "added": "2026-12-07T20:01:13.834Z"
   },
   {
-   "id": "fmxdoys9gve9",
+   "id": "fmx7st4lav8d",
    "subject": "anatomy",
    "lesson": "l5",
-   "kind": "summary",
-   "title": "ملخص المحاضرة",
-   "name": "anatomy_l5_summary_mxdoys9gve9.pdf",
-   "ext": "pdf",
-   "size": 758021,
-   "tg": "BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
-   "tgmsg": 78,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
-   "added": "2026-12-07T19:57:01.204Z"
+   "kind": "audio",
+   "title": "تسجيل المحاضرة",
+   "link": true,
+   "ext": "",
+   "size": 0,
+   "url": "https://t.me/ph39r/468",
+   "added": "2026-12-03T16:57:58.654Z"
   }
  ],
  "lessons": {
