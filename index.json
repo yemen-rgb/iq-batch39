@@ -1,5 +1,5 @@
 {
- "version": 510,
+ "version": 511,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1404,6 +1404,20 @@
    "size": 0,
    "url": "https://t.me/ph39r/406",
    "added": "2026-11-19T13:31:37.478Z"
+  },
+  {
+   "id": "fmxdoys9gve9",
+   "subject": "anatomy",
+   "lesson": "l5",
+   "kind": "summary",
+   "title": "ملخص المحاضرة",
+   "name": "anatomy_l5_summary_mxdoys9gve9.pdf",
+   "ext": "pdf",
+   "size": 758021,
+   "tg": "BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
+   "tgmsg": 78,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANOaxcPkjiXZneqB-f2JKITfX-EkF8AAj0hAAI487lQIxog-hR32YY9BA",
+   "added": "2026-12-07T19:57:01.204Z"
   }
  ],
  "lessons": {
