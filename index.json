@@ -1,5 +1,5 @@
 {
- "version": 545,
+ "version": 546,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1410,18 +1410,18 @@
    "added": "2026-11-19T13:31:37.478Z"
   },
   {
-   "id": "fmxdp72n6iyy",
+   "id": "fmxdpncs5rcf",
    "subject": "anatomy",
    "lesson": "l5",
    "kind": "summary",
-   "title": "توضيح رسومات",
-   "name": "anatomy_l5_summary_mxdp72n6iyy.pdf",
+   "title": "ترجمه",
+   "name": "anatomy_l5_summary_mxdpncs5rcf.pdf",
    "ext": "pdf",
-   "size": 2307614,
-   "tg": "BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
-   "tgmsg": 80,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
-   "added": "2026-12-07T20:03:27.906Z"
+   "size": 12167889,
+   "tg": "BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "tgmsg": 83,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "added": "2026-12-07T20:16:07.541Z"
   },
   {
    "id": "fmxdp336y3d0",
@@ -1450,18 +1450,18 @@
    "added": "2026-12-07T20:01:13.834Z"
   },
   {
-   "id": "fmxdpncs5rcf",
+   "id": "fmxdp72n6iyy",
    "subject": "anatomy",
    "lesson": "l5",
    "kind": "summary",
-   "title": "ترجمه",
-   "name": "anatomy_l5_summary_mxdpncs5rcf.pdf",
+   "title": "توضيح رسومات",
+   "name": "anatomy_l5_summary_mxdp72n6iyy.pdf",
    "ext": "pdf",
-   "size": 12167889,
-   "tg": "BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
-   "tgmsg": 83,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
-   "added": "2026-12-07T20:16:07.541Z"
+   "size": 2307614,
+   "tg": "BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
+   "tgmsg": 80,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
+   "added": "2026-12-07T20:03:27.906Z"
   },
   {
    "id": "fmx7slnv0mg6",
