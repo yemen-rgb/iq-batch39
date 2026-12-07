@@ -1,5 +1,5 @@
 {
- "version": 539,
+ "version": 540,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1486,6 +1486,20 @@
    "tgmsg": 82,
    "url": "tg:BQACAgQAAyEGAATpAgXVAANSaxcTF4gaAr8ZvrN1S6hl4V1XbJwAAkEhAAI487lQKKdadNqfuu49BA",
    "added": "2026-12-07T20:12:03.448Z"
+  },
+  {
+   "id": "fmxdpncs5rcf",
+   "subject": "anatomy",
+   "lesson": "l5",
+   "kind": "summary",
+   "title": "ترجمه",
+   "name": "anatomy_l5_summary_mxdpncs5rcf.pdf",
+   "ext": "pdf",
+   "size": 12167889,
+   "tg": "BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "tgmsg": 83,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANTaxcUC5KMcyD-205VWo_j3VT6uF0AAkIhAAI487lQPUE-T_5JJ2Y9BA",
+   "added": "2026-12-07T20:16:07.541Z"
   }
  ],
  "lessons": {
