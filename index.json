@@ -1,5 +1,5 @@
 {
- "version": 515,
+ "version": 516,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1444,6 +1444,20 @@
    "size": 0,
    "url": "https://t.me/ph39r/483",
    "added": "2026-12-07T20:01:13.834Z"
+  },
+  {
+   "id": "fmxdp72n6iyy",
+   "subject": "anatomy",
+   "lesson": "l5",
+   "kind": "summary",
+   "title": "توضيح رسومات",
+   "name": "anatomy_l5_summary_mxdp72n6iyy.pdf",
+   "ext": "pdf",
+   "size": 2307614,
+   "tg": "BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
+   "tgmsg": 80,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANQaxcRIkPWJAeK864iYX6VQNZAsokAAj8hAAI487lQ7qBTGqvPBSQ9BA",
+   "added": "2026-12-07T20:03:27.906Z"
   }
  ],
  "lessons": {
