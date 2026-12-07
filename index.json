@@ -1,5 +1,5 @@
 {
- "version": 504,
+ "version": 505,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -212,18 +212,18 @@
    "tgmsg": 29
   },
   {
-   "id": "fmwdsjc60muc",
+   "id": "fmxdoqvzf24k",
    "subject": "anatomy",
    "lesson": "l1",
    "kind": "summary",
-   "title": "ترجمة",
-   "name": "anatomy_l1_other_mwdsjc60muc.pdf",
+   "title": "مصطلحات مهمة",
+   "name": "anatomy_l1_summary_mxdoqvzf24k.pdf",
    "ext": "pdf",
-   "size": 10060799,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAAMiavoHgemMxFOITN12DOdHZL0W_xgAAiIkAAKOtNFT8CYf6y6ZZA89BA",
-   "added": "2026-11-12T16:57:16.632Z",
-   "tg": "BQACAgQAAyEGAATpAgXVAAMiavoHgemMxFOITN12DOdHZL0W_xgAAiIkAAKOtNFT8CYf6y6ZZA89BA",
-   "tgmsg": 34
+   "size": 962013,
+   "tg": "BQACAgQAAyEGAATpAgXVAANJaxcOIZl-5nSeYsoZTKz3jSjwT74AAjQhAAI487lQ4Q30JK24hsg9BA",
+   "tgmsg": 73,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANJaxcOIZl-5nSeYsoZTKz3jSjwT74AAjQhAAI487lQ4Q30JK24hsg9BA",
+   "added": "2026-12-07T19:50:52.779Z"
   },
   {
    "id": "fmwdwwghvkf9",
@@ -380,18 +380,18 @@
    "tgmsg": 27
   },
   {
-   "id": "fmxdoqvzf24k",
+   "id": "fmwdsjc60muc",
    "subject": "anatomy",
    "lesson": "l1",
    "kind": "summary",
-   "title": "مصطلحات مهمة",
-   "name": "anatomy_l1_summary_mxdoqvzf24k.pdf",
+   "title": "ترجمة",
+   "name": "anatomy_l1_other_mwdsjc60muc.pdf",
    "ext": "pdf",
-   "size": 962013,
-   "tg": "BQACAgQAAyEGAATpAgXVAANJaxcOIZl-5nSeYsoZTKz3jSjwT74AAjQhAAI487lQ4Q30JK24hsg9BA",
-   "tgmsg": 73,
-   "url": "tg:BQACAgQAAyEGAATpAgXVAANJaxcOIZl-5nSeYsoZTKz3jSjwT74AAjQhAAI487lQ4Q30JK24hsg9BA",
-   "added": "2026-12-07T19:50:52.779Z"
+   "size": 10060799,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAAMiavoHgemMxFOITN12DOdHZL0W_xgAAiIkAAKOtNFT8CYf6y6ZZA89BA",
+   "added": "2026-11-12T16:57:16.632Z",
+   "tg": "BQACAgQAAyEGAATpAgXVAAMiavoHgemMxFOITN12DOdHZL0W_xgAAiIkAAKOtNFT8CYf6y6ZZA89BA",
+   "tgmsg": 34
   },
   {
    "id": "fmwdwmlxoe5g",
