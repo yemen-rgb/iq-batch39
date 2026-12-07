@@ -1,5 +1,5 @@
 {
- "version": 538,
+ "version": 539,
  "files": [
   {
    "id": "fmw5gjo9wevy",
@@ -1472,6 +1472,20 @@
    "size": 0,
    "url": "https://t.me/ph39r/466",
    "added": "2026-12-03T16:52:10.380Z"
+  },
+  {
+   "id": "fmxdpi4fsndr",
+   "subject": "arabic2",
+   "lesson": "l4",
+   "kind": "summary",
+   "title": "المفاعيل مهم",
+   "name": "arabic2_l4_summary_mxdpi4fsndr.pdf",
+   "ext": "pdf",
+   "size": 1037115,
+   "tg": "BQACAgQAAyEGAATpAgXVAANSaxcTF4gaAr8ZvrN1S6hl4V1XbJwAAkEhAAI487lQKKdadNqfuu49BA",
+   "tgmsg": 82,
+   "url": "tg:BQACAgQAAyEGAATpAgXVAANSaxcTF4gaAr8ZvrN1S6hl4V1XbJwAAkEhAAI487lQKKdadNqfuu49BA",
+   "added": "2026-12-07T20:12:03.448Z"
   }
  ],
  "lessons": {
