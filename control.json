@@ -1,5 +1,5 @@
 {
- "version": 246,
+ "version": 247,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -76,6 +76,17 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-12-03T19:32:11.088Z",
+   "expires_at": null
+  },
+  {
+   "id": "nmxf7i449g2yh",
+   "title": "تنبيه النظام",
+   "body": "⚠️ خطأ 503-SRV.",
+   "kind": "notice",
+   "from": "admin",
+   "audience": "all",
+   "urgent": true,
+   "created_at": "2026-12-08T21:23:42.297Z",
    "expires_at": null
   }
  ],
