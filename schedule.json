@@ -1,116 +1,6 @@
 {
- "version": 66,
+ "version": 67,
  "days": {
-  "2026-11-15": {
-   "lectures": [
-    {
-     "subject": "computer_practical",
-     "title": "المجموعة D",
-     "time": "08:00",
-     "end": "09:30",
-     "room": "معمل الحاسوب",
-     "doctor": "م/ أكرم عبد الله",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "physical_pharmacy_practical",
-     "title": "المجموعة A",
-     "time": "08:00",
-     "end": "09:30",
-     "room": "معمل الصيدلانيات",
-     "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "physical_pharmacy_practical",
-     "title": "المجموعة D",
-     "time": "09:30",
-     "end": "11:00",
-     "room": "معمل الصيدلانيات",
-     "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "computer_practical",
-     "title": "المجموعة A",
-     "time": "09:30",
-     "end": "11:00",
-     "room": "معمل الحاسوب",
-     "doctor": "م/ أكرم عبد الله",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "computer_practical",
-     "title": "المجموعة B",
-     "time": "11:00",
-     "end": "12:30",
-     "room": "معمل الحاسوب",
-     "doctor": "م/ أكرم عبد الله",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "physical_pharmacy_practical",
-     "title": "المجموعة C",
-     "time": "11:00",
-     "end": "12:30",
-     "room": "معمل الصيدلانيات",
-     "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "physical_pharmacy_practical",
-     "title": "المجموعة B",
-     "time": "12:30",
-     "end": "14:00",
-     "room": "معمل الصيدلانيات",
-     "doctor": "ص/ إبراهيم قاسم",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "computer_practical",
-     "title": "المجموعة C",
-     "time": "12:30",
-     "end": "14:00",
-     "room": "معمل الحاسوب",
-     "doctor": "م/ أكرم عبد الله",
-     "status": "normal",
-     "note": ""
-    }
-   ],
-   "holiday": null
-  },
-  "2026-11-16": {
-   "lectures": [
-    {
-     "subject": "english2",
-     "title": "المحاضرة الاولى",
-     "time": "08:00",
-     "end": "10:00",
-     "room": "مدرج واحد",
-     "doctor": "الهام",
-     "status": "normal",
-     "note": ""
-    },
-    {
-     "subject": "physical_pharmacy",
-     "title": "المحاضرة الثانية",
-     "time": "10:00",
-     "end": "12:00",
-     "room": "مدرج واحد",
-     "doctor": "عبدالولي الشرجبي",
-     "status": "normal",
-     "note": ""
-    }
-   ],
-   "holiday": null
-  },
   "2026-11-17": {
    "lectures": [],
    "holiday": {
@@ -634,7 +524,14 @@
     }
    ],
    "holiday": null
+  },
+  "2026-12-08": {
+   "lectures": [],
+   "holiday": {
+    "title": "إجازة",
+    "note": ""
+   }
   }
  },
- "updated": "2026-12-06T11:59:01.060Z"
+ "updated": "2026-12-08T17:22:31.188Z"
 }
