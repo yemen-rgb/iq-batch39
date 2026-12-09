@@ -1,5 +1,5 @@
 {
- "version": 257,
+ "version": 258,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -54,17 +54,6 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-12-09T18:46:12.625Z",
-   "expires_at": null
-  },
-  {
-   "id": "nmxgneazxrjir",
-   "title": "اسعد صباحكم بكل خير...",
-   "body": "ياشباب التحضير عيكون اول نصف ساعة من المحاضرة..\nنرجو الإلتزام بالوقت المحدد...",
-   "kind": "circular",
-   "from": "admin",
-   "audience": "all",
-   "urgent": true,
-   "created_at": "2026-12-09T21:36:24.621Z",
    "expires_at": null
   }
  ],
