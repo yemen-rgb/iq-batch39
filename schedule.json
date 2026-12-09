@@ -1,13 +1,6 @@
 {
- "version": 67,
+ "version": 68,
  "days": {
-  "2026-11-17": {
-   "lectures": [],
-   "holiday": {
-    "title": "إجازة",
-    "note": ""
-   }
-  },
   "2026-11-18": {
    "lectures": [],
    "holiday": {
@@ -531,7 +524,14 @@
     "title": "إجازة",
     "note": ""
    }
+  },
+  "2026-12-09": {
+   "lectures": [],
+   "holiday": {
+    "title": "إجازة",
+    "note": ""
+   }
   }
  },
- "updated": "2026-12-08T17:22:31.188Z"
+ "updated": "2026-12-09T13:23:24.670Z"
 }
