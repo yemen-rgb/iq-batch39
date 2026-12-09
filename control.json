@@ -1,5 +1,5 @@
 {
- "version": 251,
+ "version": 252,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -65,17 +65,6 @@
    "audience": "anatomy",
    "urgent": true,
    "created_at": "2026-12-02T17:37:03.101Z",
-   "expires_at": null
-  },
-  {
-   "id": "nmx7ybftck0sj",
-   "title": "تغيير في جدول الجمعة، 4 ديسمبر",
-   "body": "🏖 إجازة — جمعة مباركة عليكم مقدماً",
-   "kind": "notice",
-   "from": "rep",
-   "audience": "all",
-   "urgent": true,
-   "created_at": "2026-12-03T19:32:11.088Z",
    "expires_at": null
   }
  ],
