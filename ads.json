@@ -1,6 +1,16 @@
 {
- "version": 56,
+ "version": 57,
  "items": [
+  {
+   "id": "amxgt4vxbbqd",
+   "img": "ads/ad_amxgt4vxbbqd.jpg",
+   "title": "تجريبي",
+   "text": "",
+   "link": "",
+   "popup": false,
+   "at": "2026-12-10T00:17:02.879Z",
+   "exp": "2026-12-13T00:17:02.879Z"
+  },
   {
    "id": "amxey8ts3m7t",
    "img": "ads/ad_amxey8ts3m7t.jpg",
