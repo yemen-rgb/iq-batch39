@@ -1,5 +1,5 @@
 {
- "version": 38,
+ "version": 39,
  "items": [
   {
    "id": "amxbt6e1aq1s",
@@ -64,7 +64,7 @@
    "due_at": "2026-12-24T05:00:00.000Z",
    "link": null,
    "created_at": "2026-12-15T17:49:50.928Z",
-   "notified": null
+   "notified": "2026-12-23T15:00:50.630Z"
   }
  ]
 }
