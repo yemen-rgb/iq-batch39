@@ -1,5 +1,5 @@
 {
- "version": 274,
+ "version": 275,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -86,11 +86,8 @@
   "at": "2026-11-25T19:30:41.871Z"
  },
  "force": {
-  "on": true,
-  "min": 99999,
-  "link": "",
-  "msg": "",
-  "at": "2026-12-27T18:25:26.130Z"
+  "on": false,
+  "at": "2026-12-27T18:34:01.245Z"
  },
  "chat": {
   "on": false,
