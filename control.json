@@ -1,5 +1,5 @@
 {
- "version": 276,
+ "version": 277,
  "notices": [
   {
    "id": "nmwmk6r6qz27m",
@@ -65,17 +65,6 @@
    "audience": "all",
    "urgent": true,
    "created_at": "2026-12-09T21:37:23.193Z",
-   "expires_at": null
-  },
-  {
-   "id": "nmy4cwmfc0ete",
-   "title": "𐩱",
-   "body": "ن",
-   "kind": "notice",
-   "from": "admin",
-   "audience": "all",
-   "urgent": true,
-   "created_at": "2026-12-26T11:49:11.688Z",
    "expires_at": null
   }
  ],
